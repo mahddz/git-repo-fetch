@@ -2,6 +2,9 @@ let textIput = document.querySelector(".get-repos input")
 let getButton = document.querySelector(".get-button")
 let textContainer = document.querySelector(".show-data")
 
+//focus in the username input
+textIput.focus();
+
 getButton.onclick = function () {
     getRepos()
 }
